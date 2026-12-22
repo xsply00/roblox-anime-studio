@@ -1,0 +1,16 @@
+{
+  "name": "roblox-anime-marketplace",
+  "metadata": {
+    "description": "Original anime combat, animation, environments and playtesting workflows for Roblox creators."
+  },
+  "owner": {
+    "name": "Dylan"
+  },
+  "plugins": [
+    {
+      "name": "roblox-anime-studio",
+      "source": "./plugins/roblox-anime-studio",
+      "description": "Practical Roblox skills for original anime action games, from R6 motion and slash textures to playable environments and multiplayer checks."
+    }
+  ]
+}
