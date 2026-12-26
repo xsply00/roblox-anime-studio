@@ -1,6 +1,11 @@
 # Roblox Anime Studio
 
-A Claude Code marketplace containing one plugin with 14 skills. Use it for original Roblox sword games, from blocking an R6 attack to confirming a server hit with two clients. The plugin provides workflows and an optional contact-sheet utility. Access to Studio, Blender and the game files comes from your own setup.
+A Claude Code marketplace with two plugins of 14 skills each:
+
+- **roblox-anime-studio** for original Roblox sword games, from blocking an R6 attack to confirming a server hit with two clients.
+- **[roblox-simulator-studio](plugins/roblox-simulator-studio/README.md)** for one-action simulators (throw, cut, train, collect), from the idea to the weekly update.
+
+The plugins provide workflows and a few helper scripts. Access to Studio, Blender and the game files comes from your own setup.
 
 ## Install
 
@@ -9,6 +14,7 @@ Use a GitHub account with read access to this repository. In Claude Code, run ea
 ```text
 /plugin marketplace add https://github.com/xsply00/roblox-anime-studio.git
 /plugin install roblox-anime-studio@roblox-anime-marketplace
+/plugin install roblox-simulator-studio@roblox-anime-marketplace
 ```
 
 For a local installation, extract the ZIP first if needed. From the directory containing the `roblox-anime-studio` folder, run these commands in a terminal.
@@ -20,7 +26,28 @@ claude plugin install roblox-anime-studio@roblox-anime-marketplace
 
 Open a fresh Claude Code session. Try `/roblox-anime-studio:video-study` with a clip or `/roblox-anime-studio:slash-vfx` with an attack screenshot. See [Claude Code's marketplace guide](https://code.claude.com/docs/en/plugins/create-marketplace).
 
-## Choose a skill
+## Simulator skills
+
+Start with `/roblox-simulator-studio:sim-start` and one sentence about the game.
+
+| Skill | What it covers |
+| --- | --- |
+| [sim-start](plugins/roblox-simulator-studio/skills/sim-start/SKILL.md) | Turn an idea into a one-sentence game, set up the project, follow the order of building. Start here. |
+| [sim-economy](plugins/roblox-simulator-studio/skills/sim-economy/SKILL.md) | Prices, power, income, rarity, luck and mutations, balanced with a simulated player. |
+| [sim-models](plugins/roblox-simulator-studio/skills/sim-models/SKILL.md) | Voxel swords, giant objects that can be cut open, dummies and plots, written as Python for Blender. |
+| [sim-pets](plugins/roblox-simulator-studio/skills/sim-pets/SKILL.md) | Animals with rigs and animations, mutations with their own models, index. |
+| [sim-map](plugins/roblox-simulator-studio/skills/sim-map/SKILL.md) | Lane, locations, plaza, plots, sky and light. Includes a check for flickering faces. |
+| [sim-ui](plugins/roblox-simulator-studio/skills/sim-ui/SKILL.md) | HUD, shop, inventory, index, settings and messages for phone, PC and gamepad. |
+| [sim-camera](plugins/roblox-simulator-studio/skills/sim-camera/SKILL.md) | Flight, training, reveal and cutscene cameras that never jump or enter a wall. |
+| [sim-juice](plugins/roblox-simulator-studio/skills/sim-juice/SKILL.md) | Effects, outlines, sounds and the size of a reward. |
+| [sim-training](plugins/roblox-simulator-studio/skills/sim-training/SKILL.md) | Dummy, moves, bubbles and leaving on purpose. |
+| [sim-server](plugins/roblox-simulator-studio/skills/sim-server/SKILL.md) | Server authority, saves, old saves and limits. |
+| [sim-shop](plugins/roblox-simulator-studio/skills/sim-shop/SKILL.md) | Passes, products, odds and the group reward. |
+| [sim-liveops](plugins/roblox-simulator-studio/skills/sim-liveops/SKILL.md) | Weekly locations, 2X events, admin panel, leaderboards. |
+| [sim-testing](plugins/roblox-simulator-studio/skills/sim-testing/SKILL.md) | Headless checks, playtests, phone view. Includes checks for interface fit and camera jumps. |
+| [sim-release](plugins/roblox-simulator-studio/skills/sim-release/SKILL.md) | Scan for foreign scripts, checklist before publishing, icon and thumbnails. |
+
+## Anime skills
 
 | Skill | When to use it |
 | --- | --- |
@@ -43,4 +70,4 @@ Open a fresh Claude Code session. Try `/roblox-anime-studio:video-study` with a 
 
 For a slam that slides through the ground, use **video-study** to locate the first contact and release frames. Use **r6-animation** to constrain the grip through the hold, **anime-combat** to align the server hit, **anime-vfx** for the seam and debris, then **playtesting** to capture the planted pose and recovery from both clients. If an effect reads sideways, isolate one layer with **slash-vfx** before touching the texture.
 
-The [lesson index](plugins/roblox-anime-studio/skills/video-study/references/lessons.md) separates observations from techniques to try. The only optional script requires Python 3, ffmpeg and ffprobe. It reads a local video and writes a new contact sheet. No media, private paths, live connections, credentials or automatic hooks are distributed. This package is prepared for personal use. Public distribution and licensing are separate decisions.
+The [lesson index](plugins/roblox-anime-studio/skills/video-study/references/lessons.md) separates observations from techniques to try. The optional script of the anime plugin requires Python 3, ffmpeg and ffprobe. It reads a local video and writes a new contact sheet. No media, private paths, live connections, credentials or automatic hooks are distributed. This package is prepared for personal use. Public distribution and licensing are separate decisions.
